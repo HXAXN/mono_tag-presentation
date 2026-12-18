@@ -93,6 +93,7 @@ h1,h2,h3,p{margin:0}
 .toons{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.2cqw;margin-bottom:1cqw}.tgn{font-size:1cqw;font-weight:700;margin-bottom:.4cqw}.tgi{display:grid;grid-template-columns:1fr 1fr;gap:.4cqw}.tgi img{width:100%;display:block;border-radius:3px;box-shadow:0 .2cqw .6cqw rgba(30,30,40,.15)}
 .tee{display:block;width:22cqw;height:22cqw;object-fit:cover;margin-top:1.6cqw;border-radius:3px;box-shadow:0 .3cqw 1cqw rgba(30,30,40,.15)}.tee+.kicker{margin-top:1.8cqw}
 .phcap.toonh{flex:none;margin:0 0 .8cqw}
+.team{color:inherit;text-decoration:underline;text-underline-offset:.3cqw}.team:hover{color:var(--ink)}
 .hint{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);font-size:12px;color:var(--sub)}
 #all{display:none}
 @media print{
@@ -173,7 +174,7 @@ const SLIDES=[
   R:`${H("09 수요조사 결과")}<div class="chain"><div class="cbox"><p class="ck">고객의 말</p><p>“옷 사진만 나와서 무신사 느낌이 난다”</p><p>“향수도 기록할 수 있나요?”</p></div><div class="carrow">↓</div><div class="cbox"><p class="ck">알게 된 것</p><p>처음 보는 사람은 화면에 나온 물건으로 서비스를 판단한다</p></div><div class="carrow">↓</div><div class="cbox me"><p class="ck">바꾼 것</p><p>라멘, 찻잔처럼 옷 외의 사례를 팀원들이 직접 기록해 탐색 탭에 올림</p></div></div>`},
  {tab:"마무리",c:"#e3ebf3",
   L:`${H("10 인사이트 · 마무리")}<p class="kicker">10</p><h2 class="title">인사이트 &amp; 마무리</h2><p class="phcap big">배운 점</p>${LI(["평소 원했던 서비스를 조원들과 만들고, 마케팅까지 직접 해 본 경험"],"big")}<p class="phcap big">다시 한다면</p>${LI(["SNS 채널마다 모노태그 계정을 따로 만든다","얼마나 많이 봤는지와 보고 얼마나 반응했는지를 함께 보고 힘을 줄 채널을 정한다","X는 조회수 11회에 참여 4건으로 참여율이 높았다"],"big")}`,
-  R:`${H("")}<div class="cover"><h2 class="title">감사합니다</h2><p class="lead">팀 모노모노</p></div>`}
+  R:`${H("")}<div class="cover"><h2 class="title">감사합니다</h2><p class="lead"><a class="team" href="https://app.notion.com/p/3-_-_-436b0e65a7ee80819708f79e2e9a0bc3" target="_blank" rel="noopener">팀 모노모노 ↗</a></p></div>`}
 ];
 const $=id=>document.getElementById(id),pL=$("pL"),pR=$("pR"),book=$("book");
 let cur=0,busy=false;
